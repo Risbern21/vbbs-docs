@@ -74,7 +74,7 @@ const config: Config = {
       title: 'VBBS',
       logo: {
         alt: 'My Site Logo',
-        src: 'img/logo.svg',
+        src: 'img/logo.jpeg',  
       },
       items: [
         {
