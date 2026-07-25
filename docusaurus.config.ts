@@ -2,8 +2,6 @@ import {themes as prismThemes} from 'prism-react-renderer';
 import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 
-// This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
-
 const config: Config = {
   title: 'Vehicle Black Box System',
   tagline: 'With IoT-Based Monitoring and Safety Analytics',
@@ -74,12 +72,12 @@ const config: Config = {
       title: 'VBBS',
       logo: {
         alt: 'My Site Logo',
-        src: 'img/logo.jpeg',  
+        src: 'img/logo.jpeg',
       },
       items: [
         {
           type: 'docSidebar',
-          sidebarId: 'tutorialSidebar',
+          sidebarId: 'mySidebar',
           position: 'left',
           label: 'Docs',
         },

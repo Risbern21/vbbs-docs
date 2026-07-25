@@ -4,4 +4,4 @@
 - [Quecpython]()
 - [C#]()
 - [SQLite]()
-- [Flutter]() 
+- [VAD model](https://github.com/snakers4/silero-vad)

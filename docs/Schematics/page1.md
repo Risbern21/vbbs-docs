@@ -1,8 +1,8 @@
 # Hardware Schematics
 
-## 1. UPS Hat
+## 1. Power mamagement system
 
 ### Resistor Values
 
 ### Schematic
-![UPS Hat image](/hardware_schematics/ups_hat.png)
+<!--![Power management system schematic image](/hardware_schematics/ups_hat.png)-->
